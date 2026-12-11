@@ -1,0 +1,401 @@
+{
+  "by_policy": {
+    "B1": {
+      "matched_M240": 114,
+      "normal": {
+        "delta_M240": 2794316218,
+        "delta_M240_matched": 181700014,
+        "delta_flat": -1239176771,
+        "drawdown_micro_bps": 1351589464,
+        "drawdown_micro_pts": 1390318879,
+        "expectancy_index_pts": -10.77545,
+        "fees": 942261416,
+        "gross": -61350000,
+        "net": -1239176771,
+        "net_bp_micro": -1203557277,
+        "slippage": 235565355,
+        "wins": 40
+      },
+      "screen": {
+        "at_least_80pct_normal_net_wins": false,
+        "drawdown_under_or_equal_1000_additive_bps": false,
+        "min_60_settled": true,
+        "no_unresolved_or_halt": true,
+        "normal_beats_M240": true,
+        "normal_beats_flat": false,
+        "stress_beats_M240": true,
+        "stress_beats_flat": false
+      },
+      "settled": 115,
+      "settled_coverage": 0.232794,
+      "slots": 494,
+      "statuses": {
+        "FLAT": 370,
+        "NO_FEATURE": 9,
+        "SETTLED": 115
+      },
+      "stress": {
+        "delta_M240": 5028845906,
+        "delta_M240_matched": 181700026,
+        "delta_flat": -1945872846,
+        "drawdown_micro_bps": 1993636899,
+        "drawdown_micro_pts": 2045260234,
+        "expectancy_index_pts": -16.920633,
+        "fees": 1413392136,
+        "gross": -61350000,
+        "net": -1945872846,
+        "net_bp_micro": -1893693599,
+        "slippage": 471130710,
+        "wins": 29
+      }
+    },
+    "FLAT": {
+      "matched_M240": 0,
+      "normal": {
+        "delta_M240": 4033492989,
+        "delta_M240_matched": null,
+        "delta_flat": 0,
+        "drawdown_micro_bps": 0,
+        "drawdown_micro_pts": 0,
+        "expectancy_index_pts": null,
+        "fees": 0,
+        "gross": 0,
+        "net": 0,
+        "net_bp_micro": 0,
+        "slippage": 0,
+        "wins": 0
+      },
+      "settled": 0,
+      "settled_coverage": 0.0,
+      "slots": 494,
+      "statuses": {
+        "FLAT": 494
+      },
+      "stress": {
+        "delta_M240": 6974718752,
+        "delta_M240_matched": null,
+        "delta_flat": 0,
+        "drawdown_micro_bps": 0,
+        "drawdown_micro_pts": 0,
+        "expectancy_index_pts": null,
+        "fees": 0,
+        "gross": 0,
+        "net": 0,
+        "net_bp_micro": 0,
+        "slippage": 0,
+        "wins": 0
+      }
+    },
+    "M240": {
+      "matched_M240": 482,
+      "normal": {
+        "delta_M240": 0,
+        "delta_M240_matched": 0,
+        "delta_flat": -4033492989,
+        "drawdown_micro_bps": 4102761255,
+        "drawdown_micro_pts": 4186300029,
+        "expectancy_index_pts": -8.368243,
+        "fees": 3921634384,
+        "gross": 868550000,
+        "net": -4033492989,
+        "net_bp_micro": -3925669258,
+        "slippage": 980408605,
+        "wins": 173
+      },
+      "settled": 482,
+      "settled_coverage": 0.975709,
+      "slots": 494,
+      "statuses": {
+        "FLAT": 9,
+        "NO_ENTRY": 1,
+        "NO_FEATURE": 2,
+        "SETTLED": 482
+      },
+      "stress": {
+        "delta_M240": 0,
+        "delta_M240_matched": 0,
+        "delta_flat": -6974718752,
+        "drawdown_micro_bps": 6858648067,
+        "drawdown_micro_pts": 7012605869,
+        "expectancy_index_pts": -14.470371,
+        "fees": 5882451542,
+        "gross": 868550000,
+        "net": -6974718752,
+        "net_bp_micro": -6817424980,
+        "slippage": 1960817210,
+        "wins": 142
+      }
+    }
+  },
+  "historical_performance_validated": false,
+  "independent_or_prospective_sessions": 0,
+  "journal_events": 1482,
+  "ledger_tip": "614d275239c27384e6916d9a75994bdc29f582a34a02273af71328a528c20c81",
+  "manifest": {
+    "replay_code_sha256": "26c02260dc4aadd5eb433966e8159b6705b9e3e596a6772beac674f12b5ecea7",
+    "source": "056e7331c1fda5625167fbb38aed31f7fbc22cb864c31bf8c41c887700e9023e",
+    "spec_sha256": "2f696a29ab93a32d23d615b7ea43f17ac9bbc6fe07cbfc91f907bd05e3005e3e",
+    "study": "B1"
+  },
+  "promotion": "HOLD",
+  "real_orders": 0,
+  "scope": "REUSED_HISTORICAL_DEVELOPMENT_ONLY",
+  "status": "RETIRE_EXACT_CONFIGURATION",
+  "years": {
+    "2017": {
+      "B1": {
+        "matched_M240": 47,
+        "normal": {
+          "delta_M240": 1514490914,
+          "delta_M240_matched": 121500012,
+          "delta_flat": -355585265,
+          "drawdown_micro_bps": 453912268,
+          "drawdown_micro_pts": 431773721,
+          "expectancy_index_pts": -7.408026,
+          "fees": 367148210,
+          "gross": 103350000,
+          "net": -355585265,
+          "net_bp_micro": -380261856,
+          "slippage": 91787055,
+          "wins": 17
+        },
+        "screen": {
+          "at_least_80pct_normal_net_wins": false,
+          "drawdown_under_or_equal_1000_additive_bps": true,
+          "min_60_settled": false,
+          "no_unresolved_or_halt": true,
+          "normal_beats_M240": true,
+          "normal_beats_flat": false,
+          "stress_beats_M240": true,
+          "stress_beats_flat": false
+        },
+        "settled": 48,
+        "settled_coverage": 0.193548,
+        "slots": 248,
+        "statuses": {
+          "FLAT": 197,
+          "NO_FEATURE": 3,
+          "SETTLED": 48
+        },
+        "stress": {
+          "delta_M240": 2619115452,
+          "delta_M240_matched": 121500018,
+          "delta_flat": -630946426,
+          "drawdown_micro_bps": 717906603,
+          "drawdown_micro_pts": 682347961,
+          "expectancy_index_pts": -13.144717,
+          "fees": 550722316,
+          "gross": 103350000,
+          "net": -630946426,
+          "net_bp_micro": -668222105,
+          "slippage": 183574110,
+          "wins": 12
+        }
+      },
+      "FLAT": {
+        "matched_M240": 0,
+        "normal": {
+          "delta_M240": 1870076179,
+          "delta_M240_matched": null,
+          "delta_flat": 0,
+          "drawdown_micro_bps": 0,
+          "drawdown_micro_pts": 0,
+          "expectancy_index_pts": null,
+          "fees": 0,
+          "gross": 0,
+          "net": 0,
+          "net_bp_micro": 0,
+          "slippage": 0,
+          "wins": 0
+        },
+        "settled": 0,
+        "settled_coverage": 0.0,
+        "slots": 248,
+        "statuses": {
+          "FLAT": 248
+        },
+        "stress": {
+          "delta_M240": 3250061878,
+          "delta_M240_matched": null,
+          "delta_flat": 0,
+          "drawdown_micro_bps": 0,
+          "drawdown_micro_pts": 0,
+          "expectancy_index_pts": null,
+          "fees": 0,
+          "gross": 0,
+          "net": 0,
+          "net_bp_micro": 0,
+          "slippage": 0,
+          "wins": 0
+        }
+      },
+      "M240": {
+        "matched_M240": 240,
+        "normal": {
+          "delta_M240": 0,
+          "delta_M240_matched": 0,
+          "delta_flat": -1870076179,
+          "drawdown_micro_bps": 2096885267,
+          "drawdown_micro_pts": 2018761867,
+          "expectancy_index_pts": -7.791984,
+          "fees": 1839980939,
+          "gross": 429900000,
+          "net": -1870076179,
+          "net_bp_micro": -1923608038,
+          "slippage": 459995240,
+          "wins": 80
+        },
+        "settled": 240,
+        "settled_coverage": 0.967742,
+        "slots": 248,
+        "statuses": {
+          "FLAT": 6,
+          "NO_ENTRY": 1,
+          "NO_FEATURE": 1,
+          "SETTLED": 240
+        },
+        "stress": {
+          "delta_M240": 0,
+          "delta_M240_matched": 0,
+          "delta_flat": -3250061878,
+          "drawdown_micro_bps": 3404739814,
+          "drawdown_micro_pts": 3287948995,
+          "expectancy_index_pts": -13.541924,
+          "fees": 2759971398,
+          "gross": 429900000,
+          "net": -3250061878,
+          "net_bp_micro": -3363516727,
+          "slippage": 919990480,
+          "wins": 65
+        }
+      }
+    },
+    "2018": {
+      "B1": {
+        "matched_M240": 67,
+        "normal": {
+          "delta_M240": 1279825304,
+          "delta_M240_matched": 60200002,
+          "delta_flat": -883591506,
+          "drawdown_micro_bps": 982007351,
+          "drawdown_micro_pts": 1040132566,
+          "expectancy_index_pts": -13.187933,
+          "fees": 575113206,
+          "gross": -164700000,
+          "net": -883591506,
+          "net_bp_micro": -823295421,
+          "slippage": 143778300,
+          "wins": 23
+        },
+        "screen": {
+          "at_least_80pct_normal_net_wins": false,
+          "drawdown_under_or_equal_1000_additive_bps": true,
+          "min_60_settled": true,
+          "no_unresolved_or_halt": true,
+          "normal_beats_M240": true,
+          "normal_beats_flat": false,
+          "stress_beats_M240": true,
+          "stress_beats_flat": false
+        },
+        "settled": 67,
+        "settled_coverage": 0.272358,
+        "slots": 246,
+        "statuses": {
+          "FLAT": 173,
+          "NO_FEATURE": 6,
+          "SETTLED": 67
+        },
+        "stress": {
+          "delta_M240": 2409730454,
+          "delta_M240_matched": 60200008,
+          "delta_flat": -1314926420,
+          "drawdown_micro_bps": 1325414794,
+          "drawdown_micro_pts": 1414313808,
+          "expectancy_index_pts": -19.625767,
+          "fees": 862669820,
+          "gross": -164700000,
+          "net": -1314926420,
+          "net_bp_micro": -1225471494,
+          "slippage": 287556600,
+          "wins": 17
+        }
+      },
+      "FLAT": {
+        "matched_M240": 0,
+        "normal": {
+          "delta_M240": 2163416810,
+          "delta_M240_matched": null,
+          "delta_flat": 0,
+          "drawdown_micro_bps": 0,
+          "drawdown_micro_pts": 0,
+          "expectancy_index_pts": null,
+          "fees": 0,
+          "gross": 0,
+          "net": 0,
+          "net_bp_micro": 0,
+          "slippage": 0,
+          "wins": 0
+        },
+        "settled": 0,
+        "settled_coverage": 0.0,
+        "slots": 246,
+        "statuses": {
+          "FLAT": 246
+        },
+        "stress": {
+          "delta_M240": 3724656874,
+          "delta_M240_matched": null,
+          "delta_flat": 0,
+          "drawdown_micro_bps": 0,
+          "drawdown_micro_pts": 0,
+          "expectancy_index_pts": null,
+          "fees": 0,
+          "gross": 0,
+          "net": 0,
+          "net_bp_micro": 0,
+          "slippage": 0,
+          "wins": 0
+        }
+      },
+      "M240": {
+        "matched_M240": 242,
+        "normal": {
+          "delta_M240": 0,
+          "delta_M240_matched": 0,
+          "delta_flat": -2163416810,
+          "drawdown_micro_bps": 2089532099,
+          "drawdown_micro_pts": 2253198185,
+          "expectancy_index_pts": -8.939739,
+          "fees": 2081653445,
+          "gross": 438650000,
+          "net": -2163416810,
+          "net_bp_micro": -2002061220,
+          "slippage": 520413365,
+          "wins": 93
+        },
+        "settled": 242,
+        "settled_coverage": 0.98374,
+        "slots": 246,
+        "statuses": {
+          "FLAT": 3,
+          "NO_FEATURE": 1,
+          "SETTLED": 242
+        },
+        "stress": {
+          "delta_M240": 0,
+          "delta_M240_matched": 0,
+          "delta_flat": -3724656874,
+          "drawdown_micro_bps": 3453908253,
+          "drawdown_micro_pts": 3724656874,
+          "expectancy_index_pts": -15.391144,
+          "fees": 3122480144,
+          "gross": 438650000,
+          "net": -3724656874,
+          "net_bp_micro": -3453908253,
+          "slippage": 1040826730,
+          "wins": 77
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "code_sha256": "26c02260dc4aadd5eb433966e8159b6705b9e3e596a6772beac674f12b5ecea7",
+  "development_years": [
+    2017,
+    2018
+  ],
+  "ledger_events": 1482,
+  "ledger_tip": "614d275239c27384e6916d9a75994bdc29f582a34a02273af71328a528c20c81",
+  "period_policy_cost_reconciliations": 18,
+  "policy_decisions": 1482,
+  "real_orders": 0,
+  "report_sha256": "d1255771aa6f1fc7e86a63d2274d8acd1b895169c84bc3771c4b1fb01e836dbd",
+  "session_slots": 494,
+  "settled_policy_positions": 597,
+  "source_sha256": "056e7331c1fda5625167fbb38aed31f7fbc22cb864c31bf8c41c887700e9023e",
+  "status": "INDEPENDENT_DECIMAL_RECONCILIATION_MATCH"
+}
