@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.csv
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+.env*
